@@ -39,6 +39,10 @@
   <label>Nome do remetente</label>
   <input id="fromName" value="CMDDI — Sala de Imprensa">
 
+  <label>Chave de acesso do serviço de tradução</label>
+  <input id="svc" type="password" placeholder="cole a chave de acesso">
+  <small class="dica">Termina em <b>gAAA</b>. Deixe em branco para manter a que já estiver salva.</small>
+
   <button onclick="salvar()">💾 Salvar Configuração</button>
   <div id="status"></div>
   <div id="atual"></div>
@@ -51,18 +55,19 @@ function mostrarAtual(){
   var c=ler();
   document.getElementById('atual').textContent =
     'Configuração atual neste navegador ('+location.hostname+'):\n'+
-    'Brevo: '+mask(c.brevo||'')+'\nRemetente: '+(c.from||'(vazio)')+'\nNome: '+(c.fromName||'(vazio)');
+    'Brevo: '+mask(c.brevo||'')+'\nRemetente: '+(c.from||'(vazio)')+'\nNome: '+(c.fromName||'(vazio)')+'\nServiço: '+mask(c.svc||'');
 }
 function salvar(){
   var ex=ler();
   var brevo=document.getElementById('brevo').value.trim()||ex.brevo||'';
   var from=document.getElementById('from').value.trim()||ex.from||'';
   var fromName=document.getElementById('fromName').value.trim()||ex.fromName||'CMDDI — Sala de Imprensa';
+  var svc=document.getElementById('svc').value.trim()||ex.svc||'';
   var st=document.getElementById('status');
-  if(!brevo){ st.className='erro'; st.textContent='⚠ Preencha a chave Brevo.'; return; }
-  localStorage.setItem(KEY, JSON.stringify({brevo:brevo,from:from,fromName:fromName}));
+  if(!brevo&&!svc){ st.className='erro'; st.textContent='⚠ Preencha ao menos uma das chaves.'; return; }
+  localStorage.setItem(KEY, JSON.stringify({brevo:brevo,from:from,fromName:fromName,svc:svc}));
   st.className='ok';
-  st.textContent='✅ Salvo com sucesso!\nBrevo: '+mask(brevo)+'\nRemetente: '+from+'\n\nAgora volte ao painel e teste o envio.';
+  st.textContent='✅ Salvo com sucesso!\nBrevo: '+mask(brevo)+'\nRemetente: '+from+'\nServiço: '+mask(svc)+'\n\nAgora volte ao painel e teste o envio.';
   mostrarAtual();
 }
 mostrarAtual();

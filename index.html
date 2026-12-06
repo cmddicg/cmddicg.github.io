@@ -6320,7 +6320,7 @@ async function admTraduzirFallback(painel, cfg, erroMsg) {
   }
   // 2º: sem nenhum serviço disponível, mantém o comportamento anterior
   var aviso = (!erroMsg || /api.?key|authentication|autentica|401|chave/i.test(erroMsg))
-      ? 'Tradução NÃO realizada: configure a chave de acesso (chave de acesso) na Sala de Imprensa → Configurações, NESTE navegador. Os campos EN/ES/FR receberão o texto em Português.'
+      ? 'Tradução NÃO realizada: configure a chave de acesso na Sala de Imprensa → Configurações, NESTE navegador. Os campos EN/ES/FR receberão o texto em Português.'
       : 'Tradução falhou ('+erroMsg+'). Os campos EN/ES/FR receberão o texto em Português.';
   notif('⚠ '+aviso);
   // Mesmo sem tradução, copiar o PT nos campos en/es/fr para não bloquear a publicação
@@ -7381,7 +7381,7 @@ function siImportarCSV() { document.getElementById('si-csv-file').click(); }
 // --- Tradução automática ---
 async function siTraduzirTudo() {
   var cfg = siCfg();
-  if (!((cfg.svc||'').trim())) { notif('⚠ Configure a chave de acesso (chave de acesso) em Configurações da Sala de Imprensa antes de traduzir.'); return; }
+  if (!((cfg.svc||'').trim())) { notif('⚠ Configure a chave de acesso em Configurações da Sala de Imprensa antes de traduzir.'); return; }
   var tit = (document.getElementById('si-r-tit-pt')||{}).value||'';
   var sub = (document.getElementById('si-r-sub-pt')||{}).value||'';
   var txt = (document.getElementById('si-r-txt-pt')||{}).value||'';

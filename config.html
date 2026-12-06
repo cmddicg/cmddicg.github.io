@@ -39,10 +39,6 @@
   <label>Nome do remetente</label>
   <input id="fromName" value="CMDDI — Sala de Imprensa">
 
-  <label>Chave Assistente (provedor)</label>
-  <input id="Assistente" type="password" placeholder="chave">
-  <small class="dica">Termina em <b>gAAA</b>. Deixe em branco para manter a que já estiver salva.</small>
-
   <button onclick="salvar()">💾 Salvar Configuração</button>
   <div id="status"></div>
   <div id="atual"></div>
@@ -55,19 +51,18 @@ function mostrarAtual(){
   var c=ler();
   document.getElementById('atual').textContent =
     'Configuração atual neste navegador ('+location.hostname+'):\n'+
-    'Brevo: '+mask(c.brevo||'')+'\nRemetente: '+(c.from||'(vazio)')+'\nNome: '+(c.fromName||'(vazio)')+'\nAssistente: '+mask(c.Assistente||'');
+    'Brevo: '+mask(c.brevo||'')+'\nRemetente: '+(c.from||'(vazio)')+'\nNome: '+(c.fromName||'(vazio)');
 }
 function salvar(){
   var ex=ler();
   var brevo=document.getElementById('brevo').value.trim()||ex.brevo||'';
   var from=document.getElementById('from').value.trim()||ex.from||'';
   var fromName=document.getElementById('fromName').value.trim()||ex.fromName||'CMDDI — Sala de Imprensa';
-  var Assistente=document.getElementById('Assistente').value.trim()||ex.Assistente||'';
   var st=document.getElementById('status');
-  if(!brevo&&!Assistente){ st.className='erro'; st.textContent='⚠ Preencha ao menos uma das chaves.'; return; }
-  localStorage.setItem(KEY, JSON.stringify({brevo:brevo,from:from,fromName:fromName,Assistente:Assistente}));
+  if(!brevo){ st.className='erro'; st.textContent='⚠ Preencha a chave Brevo.'; return; }
+  localStorage.setItem(KEY, JSON.stringify({brevo:brevo,from:from,fromName:fromName}));
   st.className='ok';
-  st.textContent='✅ Salvo com sucesso!\nBrevo: '+mask(brevo)+'\nRemetente: '+from+'\nAssistente: '+mask(Assistente)+'\n\nAgora volte ao painel e teste o envio.';
+  st.textContent='✅ Salvo com sucesso!\nBrevo: '+mask(brevo)+'\nRemetente: '+from+'\n\nAgora volte ao painel e teste o envio.';
   mostrarAtual();
 }
 mostrarAtual();

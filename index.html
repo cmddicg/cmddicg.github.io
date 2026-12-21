@@ -2748,7 +2748,7 @@ window.TRAD_AUTO = {traduzir: traduzir, traduzirCampos: traduzirCampos, pendente
     <li><a href="#noticias" data-i18n="nav.noticias">Notícias</a></li>
     <li><a href="#documentos" data-i18n="nav.documentos">Documentos</a></li>
     <li><a href="#trabalho-icet" data-i18n="nav.planos">Planos</a></li>
-    <li><a href="#convenio-editora" data-i18n="nav.editora">Editora</a></li>
+    <li><a href="#convenio-editora" data-i18n="nav.editora">Biblioteca</a></li>
     <li><a href="#artigos" data-i18n="nav.artigos">Artigos</a></li>
     <li><a href="#resolucoes-portarias" data-i18n="nav.resolucoes">Resoluções</a></li>
     <li><a href="#caciques" data-i18n="nav.caciques">Caciques</a></li>
@@ -3149,16 +3149,16 @@ window.TRAD_AUTO = {traduzir: traduzir, traduzirCampos: traduzirCampos, pendente
 .ce-eyb{display:inline-block;font-size:.72rem;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--ce-ac);margin-bottom:.7rem}
 .ce-h2{font-family:var(--ce-fonte);font-size:clamp(1.8rem,3.6vw,2.8rem);line-height:1.15;max-width:30ch;margin:0 0 1rem;background:linear-gradient(120deg,var(--ce-tx) 0%,var(--ce-tx) 40%,var(--ce-ac) 50%,var(--ce-tx) 60%,var(--ce-tx) 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:ceBrilho 9s ease-in-out infinite}
 @keyframes ceBrilho{0%,100%{background-position:0%}50%{background-position:100%}}
-.ce-lead{font-size:1.06rem;line-height:1.8;color:var(--ce-tx2);max-width:78ch;margin:0 0 2.4rem}
+.ce-lead{font-size:1.06rem;line-height:1.8;color:var(--ce-tx2);max-width:78ch;margin:0 0 2.4rem;text-align:justify;hyphens:auto}
 .ce-pils{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem;margin:0 0 3rem;padding:0}
 .ce-pils li{position:relative;padding:1.3rem 1.3rem 1.2rem 1.3rem;border-radius:16px;background:color-mix(in srgb,var(--ce-tx) 5%,transparent);border:1px solid color-mix(in srgb,var(--ce-tx) 14%,transparent)}
 .ce-pils li i{display:block;width:14px;height:14px;transform:rotate(45deg);background:var(--ce-ac);box-shadow:0 0 0 4px color-mix(in srgb,var(--ce-ac) 25%,transparent);margin:0 0 1rem 4px;animation:cePulso 2.8s ease-in-out infinite}
 .ce-pils li:nth-child(2) i{background:var(--ce-ac2);animation-delay:.9s}.ce-pils li:nth-child(3) i{background:var(--ce-ac3);animation-delay:1.8s}
 @keyframes cePulso{50%{box-shadow:0 0 0 9px color-mix(in srgb,var(--ce-ac) 0%,transparent)}}
 .ce-pils b{display:block;font-family:var(--ce-fonte);font-size:1.15rem;color:var(--ce-ac);margin-bottom:.35rem}
-.ce-pils span{font-size:.93rem;line-height:1.65;color:var(--ce-tx2)}
+.ce-pils span{display:block;font-size:.93rem;line-height:1.65;color:var(--ce-tx2);text-align:justify;hyphens:auto}
 .ce-lh{font-family:var(--ce-fonte);font-size:1.5rem;color:var(--ce-tx);margin:0 0 .3rem}
-.ce-lp{color:var(--ce-tx2);margin:0 0 1.6rem}
+.ce-lp{color:var(--ce-tx2);margin:0 0 1.6rem;text-align:justify;hyphens:auto}
 .ce-livros{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;margin:0 0 3.2rem;padding:0;list-style:none}
 .ce-livro{margin:0;text-align:center}
 .ce-capa{position:relative;display:block;border-radius:6px 10px 10px 6px;overflow:hidden;box-shadow:-5px 0 0 -1px rgba(0,0,0,.45),0 22px 38px -18px rgba(0,0,0,.85);transition:transform .45s cubic-bezier(.3,1.4,.5,1),box-shadow .45s;transform:perspective(900px) rotateY(-7deg)}
@@ -3178,7 +3178,7 @@ window.TRAD_AUTO = {traduzir: traduzir, traduzirCampos: traduzirCampos, pendente
 .ce-lk:focus-visible{outline:3px solid var(--ce-ac);outline-offset:3px}
 .ce-lk .k{font-size:.7rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--ce-ac3)}
 .ce-lk h3{font-family:var(--ce-fonte);font-size:1.3rem;line-height:1.25;color:var(--ce-ac);margin:0}
-.ce-lk p{font-size:.95rem;line-height:1.7;color:var(--ce-tx2);margin:0 0 .8rem;flex:1}
+.ce-lk p{font-size:.95rem;line-height:1.7;color:var(--ce-tx2);margin:0 0 .8rem;flex:1;text-align:justify;hyphens:auto}
 .ce-lk .bt{align-self:flex-start;display:inline-flex;align-items:center;gap:.5rem;padding:.7rem 1.3rem;border-radius:999px;font-weight:700;font-size:.9rem;color:#fff;background:linear-gradient(135deg,#9B5A2F,#C47A3A)}
 .ce-lk.v .bt{background:linear-gradient(135deg,#3F6B2A,#5A8F3C)}
 .ce-lk .bt::after{content:'\2192';transition:transform .3s}
@@ -3191,9 +3191,9 @@ window.TRAD_AUTO = {traduzir: traduzir, traduzirCampos: traduzirCampos, pendente
 <section class="cedt" id="convenio-editora" aria-labelledby="ce-tit">
   <i class="ce-orn a" aria-hidden="true"></i><i class="ce-orn b" aria-hidden="true"></i>
   <div class="ce-wrap">
-    <span class="ce-eyb" data-i18n="ce.eyb">Convênio com a Editora Cacique Enir Terena</span>
-    <h2 class="ce-h2" id="ce-tit" data-i18n="ce.h2">Saberes indígenas em livro, com acesso livre</h2>
-    <p class="ce-lead" data-i18n="ce.lead">O CMDDI mantém convênio com a Editora Cacique Enir Terena, selo editorial do Instituto Cacique Enir Terena (ICET), para apoiar a publicação e a difusão de obras de autoria indígena. Os livros da Coleção Saberes Originários podem ser lidos gratuitamente, folha a folha, no próprio navegador.</p>
+    <span class="ce-eyb" data-i18n="ce.eyb">Ação conjunta do CMDDI, ICET, FOCAMS e IFMS</span>
+    <h2 class="ce-h2" id="ce-tit" data-i18n="ce.h2">Biblioteca de Saberes Indígenas</h2>
+    <p class="ce-lead" data-i18n="ce.lead">A Biblioteca reúne as obras de autoria indígena publicadas pela Editora Cacique Enir Terena, selo editorial do Instituto Cacique Enir Terena (ICET), em ação conjunta com o CMDDI, o FOCAMS e o IFMS. O CMDDI mantém convênio com a Editora para apoiar a publicação e a difusão dessas obras, e os livros da Coleção Saberes Originários podem ser lidos gratuitamente, folha a folha, no próprio navegador.</p>
     <ul class="ce-pils">
       <li><i aria-hidden="true"></i><b data-i18n="ce.p1t">Autoria indígena</b><span data-i18n="ce.p1p">Toda obra do selo conta com ao menos um autor indígena entre os seus autores.</span></li>
       <li><i aria-hidden="true"></i><b data-i18n="ce.p2t">Leitura gratuita</b><span data-i18n="ce.p2p">Cada livro abre em um leitor online, com páginas para folhear, miniaturas e busca por palavras no texto.</span></li>
@@ -10240,10 +10240,10 @@ const I18N = {
   "docN.planoEstadual": {"pt": "Plano Estadual Integrado dos Povos Indígenas de MS: MS Povos Indígenas 2027 a 2030", "en": "Integrated State Plan for the Indigenous Peoples of MS: MS Indigenous Peoples 2027 to 2030", "es": "Plan Estatal Integrado de los Pueblos Indígenas de MS: MS Pueblos Indígenas 2027 a 2030", "fr": "Plan intégré de l’État pour les peuples autochtones du MS : MS Peuples autochtones 2027 à 2030"},
   "docN.planoEstadualMeta": {"pt": "ICET · a pedido do CMDDI e do FOCAMS · elaboração de Germano Coelho Ramos Rocha-Silva, mestre em Propriedade Intelectual e Transferência de Tecnologia para a Inovação, com acompanhamento institucional de Maria Auxiliadora Bezerra · nov. 2026 · 100 páginas", "en": "ICET · at the request of CMDDI and FOCAMS · prepared by Germano Coelho Ramos Rocha-Silva, master in Intellectual Property and Technology Transfer for Innovation, with the institutional guidance of Maria Auxiliadora Bezerra · Nov. 2026 · 100 pages", "es": "ICET · a pedido del CMDDI y del FOCAMS · elaboración de Germano Coelho Ramos Rocha-Silva, magíster en Propiedad Intelectual y Transferencia de Tecnología para la Innovación, con el acompañamiento institucional de Maria Auxiliadora Bezerra · nov. 2026 · 100 páginas", "fr": "ICET · à la demande du CMDDI et du FOCAMS · élaboré par Germano Coelho Ramos Rocha-Silva, master en propriété intellectuelle et transfert de technologie pour l’innovation, avec l’accompagnement institutionnel de Maria Auxiliadora Bezerra · nov. 2026 · 100 pages"},
   "nav.planos": {"pt": "Planos", "en": "Plans", "es": "Planes", "fr": "Plans"},
-  "nav.editora": {"pt": "Editora", "en": "Press", "es": "Editorial", "fr": "Éditions"},
-  "ce.eyb": {"pt": "Convênio com a Editora Cacique Enir Terena", "en": "Agreement with the Cacique Enir Terena Press", "es": "Convenio con la Editorial Cacique Enir Terena", "fr": "Convention avec les Éditions Cacique Enir Terena"},
-  "ce.h2": {"pt": "Saberes indígenas em livro, com acesso livre", "en": "Indigenous knowledge in book form, freely accessible", "es": "Saberes indígenas en libro, de acceso libre", "fr": "Les savoirs autochtones en livre, en libre accès"},
-  "ce.lead": {"pt": "O CMDDI mantém convênio com a Editora Cacique Enir Terena, selo editorial do Instituto Cacique Enir Terena (ICET), para apoiar a publicação e a difusão de obras de autoria indígena. Os livros da Coleção Saberes Originários podem ser lidos gratuitamente, folha a folha, no próprio navegador.", "en": "CMDDI has an agreement with the Cacique Enir Terena Press, the publishing imprint of the Cacique Enir Terena Institute (ICET), to support the publication and dissemination of works by Indigenous authors. The books of the Saberes Originários Collection can be read free of charge, page by page, in the browser.", "es": "El CMDDI mantiene un convenio con la Editorial Cacique Enir Terena, sello editorial del Instituto Cacique Enir Terena (ICET), para apoyar la publicación y la difusión de obras de autoría indígena. Los libros de la Colección Saberes Originarios pueden leerse gratuitamente, página por página, en el propio navegador.", "fr": "Le CMDDI a conclu une convention avec les Éditions Cacique Enir Terena, label éditorial de l’Institut Cacique Enir Terena (ICET), pour soutenir la publication et la diffusion d’œuvres d’auteurs autochtones. Les livres de la Collection Saberes Originários peuvent être lus gratuitement, page par page, dans le navigateur."},
+  "nav.editora": {"pt": "Biblioteca", "en": "Library", "es": "Biblioteca", "fr": "Bibliothèque"},
+  "ce.eyb": {"pt": "Ação conjunta do CMDDI, ICET, FOCAMS e IFMS", "en": "Joint action of CMDDI, ICET, FOCAMS and IFMS", "es": "Acción conjunta del CMDDI, ICET, FOCAMS e IFMS", "fr": "Action conjointe du CMDDI, de l’ICET, du FOCAMS et de l’IFMS"},
+  "ce.h2": {"pt": "Biblioteca de Saberes Indígenas", "en": "Library of Indigenous Knowledge", "es": "Biblioteca de Saberes Indígenas", "fr": "Bibliothèque des Savoirs Autochtones"},
+  "ce.lead": {"pt": "A Biblioteca reúne as obras de autoria indígena publicadas pela Editora Cacique Enir Terena, selo editorial do Instituto Cacique Enir Terena (ICET), em ação conjunta com o CMDDI, o FOCAMS e o IFMS. O CMDDI mantém convênio com a Editora para apoiar a publicação e a difusão dessas obras, e os livros da Coleção Saberes Originários podem ser lidos gratuitamente, folha a folha, no próprio navegador.", "en": "The Library brings together the works by Indigenous authors published by the Cacique Enir Terena Press, the publishing imprint of the Cacique Enir Terena Institute (ICET), in joint action with CMDDI, FOCAMS and IFMS. CMDDI has an agreement with the Press to support the publication and dissemination of these works, and the books of the Saberes Originários Collection can be read free of charge, page by page, in the browser.", "es": "La Biblioteca reúne las obras de autoría indígena publicadas por la Editorial Cacique Enir Terena, sello editorial del Instituto Cacique Enir Terena (ICET), en acción conjunta con el CMDDI, el FOCAMS y el IFMS. El CMDDI mantiene un convenio con la Editorial para apoyar la publicación y la difusión de estas obras, y los libros de la Colección Saberes Originarios pueden leerse gratuitamente, página por página, en el propio navegador.", "fr": "La Bibliothèque réunit les œuvres d’auteurs autochtones publiées par les Éditions Cacique Enir Terena, label éditorial de l’Institut Cacique Enir Terena (ICET), dans une action conjointe avec le CMDDI, le FOCAMS et l’IFMS. Le CMDDI a conclu une convention avec les Éditions pour soutenir la publication et la diffusion de ces œuvres, et les livres de la Collection Saberes Originários peuvent être lus gratuitement, page par page, dans le navigateur."},
   "ce.p1t": {"pt": "Autoria indígena", "en": "Indigenous authorship", "es": "Autoría indígena", "fr": "Auteurs autochtones"},
   "ce.p1p": {"pt": "Toda obra do selo conta com ao menos um autor indígena entre os seus autores.", "en": "Every work of the imprint has at least one Indigenous author among its authors.", "es": "Toda obra del sello cuenta con al menos un autor indígena entre sus autores.", "fr": "Chaque œuvre du label compte au moins un auteur autochtone parmi ses auteurs."},
   "ce.p2t": {"pt": "Leitura gratuita", "en": "Free reading", "es": "Lectura gratuita", "fr": "Lecture gratuite"},
